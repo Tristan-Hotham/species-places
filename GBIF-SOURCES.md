@@ -1,0 +1,36 @@
+# Named for a Place, Living Somewhere Else? · GBIF sources
+
+GBIF.org (2026). Occurrence counts by country, map bounds and taxonomic information accessed through the GBIF Occurrence, Maps and Species APIs. The source datasets have individual licences. The archived summaries contain no individual occurrence records.
+
+CC BY 4.0 covers Tristan Hotham’s original contributions where he holds the rights. Source material keeps its own terms. Original code is under MIT. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Suggested source citation
+
+GBIF.org (accessed 2026). Occurrence counts, country facets, map bounds and taxonomic data. [Occurrence API](https://techdocs.gbif.org/en/openapi/v1/occurrence), [Maps API](https://techdocs.gbif.org/en/openapi/v2/maps) and [Species API](https://techdocs.gbif.org/en/openapi/v1/species). Cite the study DOI below for the archived processing. The exact access day is unrecorded.
+
+## Query register
+
+The following are the templates in code/00_fetch_gbif.py. Substitute a numeric key from GBIF-KEYS.csv or a URL-encoded name. These templates describe the method. They are not an HTTP request log.
+
+- https://api.gbif.org/v1/occurrence/search?taxonKey={key}&hasCoordinate=true&hasGeospatialIssue=false&occurrenceStatus=PRESENT&limit=0&facet=country&facetLimit=300
+- https://api.gbif.org/v2/map/occurrence/density/capabilities.json?taxonKey={key}
+- https://api.gbif.org/v1/species/{key}
+- https://api.gbif.org/v1/species/match?name={name}&strict=true
+
+The coordinate, issue and presence filters belong to the occurrence count. The map bounds request uses the taxon key alone. The study stores summaries, bounding boxes, name matches and taxonomic fields. Wikidata is CC0. Natural Earth is public domain.
+
+## Archived inputs
+
+gbif_ranges_full.json holds 2,509 key summaries under R and 675 name match results under M. The epithet sample uses 7,796 separate country summaries. The inputs overlap by 23 keys. GBIF-KEYS.csv identifies both series, including unused keys, and 10,282 distinct keys overall. The tables retain 2,505 keyed rows in taxa_named.csv and 7,756 in epithet_taxa_sample.csv. Each retained count matches its archived summary. This does not independently validate the taxonomic matches.
+
+The archived response format differs from the helper script’s output. The saved inputs preserve the study data. Re-running current endpoints may return different counts and names.
+
+## Attribution limits
+
+GBIF.org provides access to datasets published by many institutions under CC0, CC BY or CC BY-NC. This study distributes summaries. No individual occurrence records are included. The author grants no separate licence over publishers’ records.
+
+The files contain no GBIF occurrence download DOI or complete list of contributing publishers. Taxon keys identify taxa, not datasets. [GBIF citation guidance](https://www.gbif.org/citation-guidelines) recommends a derived dataset citation for search API data. Registration requires the underlying dataset identifiers. On a refresh, retain dataset citations and create a citable source snapshot where applicable. A later download cannot certify the historical inputs.
+
+## Study
+
+Tristan Hotham (2026). Named for a Place, Living Somewhere Else?. [Study record](https://doi.org/10.5281/zenodo.24058122). [Interactive version](https://maps.tristanhotham.com/species-places/). Source review dated 16 December 2026.

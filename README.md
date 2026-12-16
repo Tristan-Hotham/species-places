@@ -1,5 +1,7 @@
 # Named for a place, living somewhere else?
 
+> **Sources and reuse** · GBIF.org (2026). Occurrence counts by country, map bounds and taxonomic information accessed through the GBIF Occurrence, Maps and Species APIs. The source datasets have individual licences. The archived summaries contain no individual occurrence records. CC BY 4.0 covers Tristan Hotham’s original contributions where he holds the rights. Source material keeps its own terms. Original code is under MIT. See [LICENCES.md](LICENCES.md).
+
 Do species named after a place live there? 2,901 species and subspecies that Wikidata says are named after a place with coordinates, and 61,815 whose Latin epithet names a place (202 adjectives such as anglica, scotica, hibernica, japonica), tested against where GBIF records them.
 
 Interactive page: https://maps.tristanhotham.com/species-places/
@@ -60,10 +62,10 @@ python3 code/06_release.py      # blog post, Zenodo files
 ## Sources and licences
 
 - Wikidata (https://www.wikidata.org/), CC0: taxa, namesakes, coordinates, countries.
-- GBIF.org (https://www.gbif.org/), occurrence, species and maps APIs, 2026. Records are published by their datasets under CC0, CC BY or CC BY-NC; only counts aggregated by country and bounding boxes are redistributed here. Please cite GBIF.org when reusing.
+- GBIF.org (https://www.gbif.org/), occurrence, species and maps APIs, 2026. Records are published by their datasets under CC0, CC BY or CC BY-NC; the files contain aggregate counts, coarse bounds and taxonomy. See GBIF-SOURCES.md. Please cite GBIF.org when reusing.
 - Natural Earth (public domain): country outlines.
 - Base map on the page: The Inked World (https://maps.tristanhotham.com/ink-map/), OpenStreetMap vector tiles by OpenFreeMap (ODbL), AWS Terrain Tiles. Fonts: MedievalSharp, IM Fell (SIL OFL).
-- Derived data, text and figures: CC BY 4.0. Code: MIT.
+- CC BY 4.0 covers Tristan Hotham’s original contributions where he holds the rights. Source material keeps its own terms. Original code is under MIT.
 
 ## Citation
 
@@ -72,3 +74,4 @@ Hotham, T. (2026) Named for a place, living somewhere else? Species named after 
 Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
