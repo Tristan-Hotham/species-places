@@ -42,7 +42,11 @@ for fn in os.listdir(Z):
     os.remove(os.path.join(Z, fn))
 shutil.copy(f"{REL}/paper/{NAME}.pdf", f"{Z}/{NAME}.pdf")
 zp = f"{Z}/species-places_data_and_code.zip"
+from check_gbif import check as check_gbif_sources
+credit_files = check_gbif_sources(ROOT)
 with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
+    for credit in credit_files:
+        z.write(os.path.join(ROOT, credit), "species-places/" + credit)
     for dd in ("code", "js", "data", "data/raw"):
         for fn in sorted(os.listdir(os.path.join(ROOT, dd))):
             p = os.path.join(ROOT, dd, fn)
