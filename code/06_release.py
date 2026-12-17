@@ -49,7 +49,7 @@ with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
             if fn.endswith(".pyc") or fn == "__pycache__" or not os.path.isfile(p):
                 continue
             z.write(p, f"species-places/{dd}/{fn}")
-    for fn in ("README.md", "LICENSE", "index.html"):
+    for fn in ("README.md", "LICENSE", "LICENCES.md", "GBIF-SOURCES.md", "GBIF-KEYS.csv", "GBIF-SNAPSHOT.sha256", "GBIF-INPUTS.csv", "index.html"):
         z.write(os.path.join(ROOT, fn), f"species-places/{fn}")
     z.write(os.path.join(ROOT, "reddit", "collage.py"), "species-places/reddit/collage.py")
 tex = open(f"{REL}/paper/{NAME}.tex", encoding="utf-8").read()

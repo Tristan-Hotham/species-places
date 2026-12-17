@@ -75,3 +75,4 @@ Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
 
+[GBIF input register](GBIF-INPUTS.csv) · [Source citations and limits](GBIF-SOURCES.md). Include these with the archived summaries. The historical publisher list is incomplete.
