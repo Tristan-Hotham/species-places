@@ -68,7 +68,7 @@ python3 code/06_release.py      # blog post, Zenodo files
 - GBIF.org (https://www.gbif.org/), occurrence, species and maps APIs, 2026. Records are published by their datasets under CC0, CC BY or CC BY-NC; only counts aggregated by country and bounding boxes are redistributed here. Please cite GBIF.org when reusing.
 - Natural Earth (public domain): country outlines.
 - Base map on the page: The Inked World (https://maps.tristanhotham.com/ink-map/), OpenStreetMap vector tiles by OpenFreeMap (ODbL), AWS Terrain Tiles. Fonts: MedievalSharp, IM Fell (SIL OFL).
-- Derived data, text and figures: CC BY 4.0. Code: MIT.
+- Original contributions only: CC BY 4.0. GBIF publisher terms vary. Code: MIT.
 
 ## Citation
 
@@ -88,7 +88,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Text, figures, the paper, the collage and the derived data in data/: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
+Original contributions only, excluding third-party data: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
 
 Wikidata content is CC0. The GBIF counts in data/ are aggregated from occurrence records published under CC0, CC BY or CC BY-NC by their datasets; cite GBIF.org when reusing them.
 """

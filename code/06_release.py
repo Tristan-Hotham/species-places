@@ -58,11 +58,11 @@ ab = re.sub(r"\\textit\{([^}]*)\}", r"\1", ab).replace("\\%", "%").replace("\\&"
 assert "\\" not in ab and "$" not in ab, ab
 zmeta = {"title": "Named for a Place, Living Somewhere Else? Species Named After Places, Tested Against Where GBIF Records Them",
          "upload_type": "publication", "publication_type": "workingpaper",
-         "description": f"<p>{ab}</p><p>Interactive page: <a href=\"{PAGE}\">{PAGE}</a>. Data and code: <a href=\"{REPO}\">{REPO}</a>. Blog post: {{https://blog.tristanhotham.com/2026/10/31/species-places/}}.</p><p>Sources: Wikidata (CC0); GBIF.org occurrence, species and maps APIs (counts aggregated by country; records published under CC0, CC BY or CC BY-NC); Natural Earth (public domain). Derived data CC BY 4.0, code MIT.</p>",
+         "description": f"<p>{ab}</p><p>Interactive page: <a href=\"{PAGE}\">{PAGE}</a>. Data and code: <a href=\"{REPO}\">{REPO}</a>. Blog post: {{https://blog.tristanhotham.com/2026/10/31/species-places/}}.</p><p>Sources: Wikidata (CC0); GBIF.org occurrence, species and maps APIs (counts aggregated by country; records published under CC0, CC BY or CC BY-NC); Natural Earth (public domain). Original contributions CC BY 4.0, code MIT. GBIF publisher terms vary.</p>",
          "creators": [{"name": "Hotham, Tristan", "affiliation": "Independent researcher", "orcid": "0000-0003-4931-9349"}],
          "keywords": ["biological nomenclature", "toponyms", "specific epithets", "GBIF", "Wikidata", "species distributions", "misnomers", "biodiversity data"],
          "license": "cc-by-4.0", "language": "eng",
-         "notes": "Text, figures and derived data CC BY 4.0; code MIT. Wikidata content CC0; GBIF counts aggregated with citation to GBIF.org.",
+         "notes": "CC BY 4.0 applies only to original contributions. Source licences remain in force; code MIT. Wikidata content CC0; GBIF counts aggregated with citation to GBIF.org.",
          "related_identifiers": [{"identifier": REPO, "relation": "isSupplementedBy", "resource_type": "software"},
                                  {"identifier": PAGE, "relation": "isSupplementedBy", "resource_type": "other"},
                                  {"identifier": "https://www.gbif.org/", "relation": "isDerivedFrom", "resource_type": "dataset"},
